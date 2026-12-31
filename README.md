@@ -1,3 +1,10 @@
+# SupplyFlow – AI Product Manager Agent
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/salmansheikh87-a11y/supplyflow-ai-product-manager-agent/blob/main/SupplyFlow_AI_Product_Manager_Agent.ipynb)
+
+An AI-powered Product Management workflow that transforms customer feedback into structured product insights, prioritised opportunities, and a Product Requirements Document (PRD).
+
+
 # SupplyFlow — AI Product Manager Agent
 
 An AI-powered Product Management agent that transforms customer feedback into actionable product insights, prioritised opportunities, and a structured Product Requirements Document (PRD).
